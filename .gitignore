@@ -1,0 +1,27 @@
+# API Key（绝对不要上传）
+.env
+
+# 打包输出
+dist/
+build/
+*.spec
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 知识库（私密资料）
+knowledge.md
+
+# 日志
+error.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+.DS_Store
